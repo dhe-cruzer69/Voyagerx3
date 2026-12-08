@@ -1,4 +1,4 @@
-<div align="center">
+# Voyagerx3
 
 <img src="https://raw.githubusercontent.com/Termix-SSH/Termix/main/public/icon.svg" width="120" height="120" alt="Termix Logo" />
 
